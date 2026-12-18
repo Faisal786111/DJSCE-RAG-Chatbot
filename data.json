@@ -1,0 +1,226 @@
+{
+  "institute_data": {
+    "1. Basic Information": {
+      "institute_name": "Dwarkadas J. Sanghvi College of Engineering",
+      "abbreviation": "DJSCE",
+      "type": "Gujarati Linguistic Minority, Autonomous Institution",
+      "established_year": 1994,
+      "affiliation": "University of Mumbai",
+      "governing_body": "Shri Vile Parle Kelavani Mandal (SVKM)",
+      "accreditations": {
+        "AICTE": true,
+        "NBA": "UG programs previously accredited through A.Y. 2023-24; verify current renewal status",
+        "NAAC": "A Grade (CGPA: 3.18)"
+      },
+      "location": {
+        "address": "Plot No. U-15, J.V.P.D. Scheme, Bhaktivedanta Swami Marg, Opp. Cooper Hospital, Vile Parle (West), Mumbai – 400056, Maharashtra, India",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India"
+      },
+      "contact": {
+        "phone": [
+          "022-42335000",
+          "022-42335001"
+        ],
+        "email": [
+          "info@djsce.ac.in",
+          "admin@djsce.ac.in"
+        ],
+        "website": "https://www.djsce.ac.in"
+      },
+      "overview": "Dwarkadas J. Sanghvi College of Engineering (DJSCE) is an autonomous engineering institute in Vile Parle (West), Mumbai under SVKM, affiliated with the University of Mumbai."
+    },
+    "2. Courses Offered": {
+      "undergraduate_programs": [
+        {
+          "program": "B.Tech in Computer Engineering",
+          "intake": 180,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Information Technology",
+          "intake": 180,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Electronics and Telecommunication Engineering",
+          "intake": 180,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Mechanical Engineering",
+          "intake": 180,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Computer Science and Engineering (Data Science)",
+          "intake": 180,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Artificial Intelligence and Machine Learning",
+          "intake": 120,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Artificial Intelligence (AI) and Data Science",
+          "intake": 60,
+          "duration_years": 4
+        },
+        {
+          "program": "B.Tech in Computer Science and Engineering (IoT and Cyber Security with Block Chain Technology)",
+          "intake": 60,
+          "duration_years": 4
+        }
+      ],
+      "postgraduate_programs": [
+        {
+          "program": "M.Tech in Computer Engineering",
+          "duration_years": 2
+        },
+        {
+          "program": "M.Tech in Electronics and Telecommunication Engineering",
+          "duration_years": 2
+        },
+        {
+          "program": "M.Tech in Mechanical Engineering",
+          "duration_years": 2
+        }
+      ],
+      "phd_programs": {
+        "disciplines": [
+          "Computer Engineering",
+          "Electronics and Telecommunication Engineering",
+          "Mechanical Engineering"
+        ],
+        "duration_years": 3
+      }
+    },
+    "3. Fee Structure (2026–27)": {
+      "first_year_btech_fra_total": "₹2,29,625",
+      "prior_year_2025_26_tuition_fee": "₹1,98,696",
+      "prior_year_2025_26_development_fee": "₹29,804",
+      "note": "Approved by Fees Regulating Authority (FRA); applies to CAP (Open), CAP (GCLM), and ILS seats.",
+      "fee_concessions": [
+        "Government freeships/scholarships via MahaDBT as applicable",
+        "AICTE-TFWS tuition waiver for eligible CAP candidates"
+      ]
+    },
+    "4. Curriculum Highlights": {
+      "scheme": "DJS23 Autonomous Scheme (University of Mumbai)",
+      "options": [
+        "Honours Degree Programs",
+        "Minor Degree Programs",
+        "Direct Second Year (DSE) lateral entry support"
+      ]
+    },
+    "5. Departments": {
+      "list": [
+        "Computer Engineering",
+        "Information Technology",
+        "Electronics and Telecommunication Engineering",
+        "Mechanical Engineering",
+        "Computer Science and Engineering (Data Science)",
+        "Artificial Intelligence and Machine Learning",
+        "Artificial Intelligence (AI) and Data Science",
+        "Computer Science and Engineering (IoT and Cyber Security with Block Chain Technology)",
+        "Basic Science & Humanities"
+      ]
+    },
+    "6. Infrastructure": {
+      "campus_area": "SVKM Vile Parle (West) campus (no on-campus hostel)",
+      "facilities": [
+        "Air-conditioned classrooms and seminar halls",
+        "Virtual cloud software and computing labs",
+        "Central library and research centers"
+      ]
+    },
+    "7. Placements": {
+      "placement_drive_2026": {
+        "students_placed": 679,
+        "average_package_lpa": 13.0,
+        "median_package_lpa": 11.89,
+        "highest_package_lpa": 160.0
+      },
+      "nirf_2026_reported": {
+        "ug_placed": 565,
+        "pg_placed": 1
+      },
+      "top_recruiters": [
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Morgan Stanley",
+        "Oracle",
+        "Adobe",
+        "Accenture",
+        "Infosys",
+        "Wipro",
+        "Hindustan Unilever Limited"
+      ]
+    },
+    "8. Student Activities": {
+      "technical_chapters_and_clubs": [
+        "DJS ACM",
+        "DJS CSI",
+        "DJS IEEE",
+        "DJS IETE",
+        "DJS IICHE",
+        "DJS ISME",
+        "DJS SAE",
+        "DJS ISHRAE",
+        "DJS RAS",
+        "DJS PACEMAKERS",
+        "DJS S4DS",
+        "DJS ACM SIGAI",
+        "DJS ISACA",
+        "DJS NSDC",
+        "DJS Unicode",
+        "DJS Synapse",
+        "DJS Google Developer Group (GDG)",
+        "DJS Compute"
+      ],
+      "cultural_and_social": [
+        "DJS TC",
+        "DJS N.S.S.",
+        "DJS Beats",
+        "DJS Aura",
+        "DJS Panache",
+        "DJS E-cell",
+        "DJS Express"
+      ]
+    },
+    "9. Research & Innovation": {
+      "notable_grants": [
+        "USD 75,000 research grant from Google (November 2024)"
+      ],
+      "focus_areas": [
+        "Patents, design registrations, and copyrights",
+        "Departmental research centers (Computer, EXTC, Mechanical)"
+      ]
+    },
+    "10. Admissions": {
+      "year": "2026–27",
+      "admission_process": "Merit-based via MHT-CET / JEE Main through CAP rounds, ILS, and ACAP/vacancy rounds as notified.",
+      "fee_approval": "Approved by Fees Regulating Authority (FRA), Government of Maharashtra"
+    },
+    "11. Global & Alumni": {
+      "parent_trust": "Shri Vile Parle Kelavani Mandal (SVKM)",
+      "outcomes": [
+        "Higher studies admissions in India and abroad",
+        "Industry placement across software, finance, and core engineering"
+      ]
+    },
+    "12. Achievements & Recognition": {
+      "autonomy_status": "Empowered Autonomy granted by the University of Mumbai",
+      "ranking": "Placed in the Top 300 institutions in NIRF 2025",
+      "surveys_2025": [
+        "India Today (2025): 7th among Top 10 Engineering Institutes; 1st West Zone Private Engineering College",
+        "Times Engineering Survey (2025): 1st among Top 10 Engineering Colleges in Mumbai",
+        "The Week Hansa Research (2025): 34th All India; 1st Private Engineering College in Mumbai, Maharashtra, and West Zone"
+      ]
+    },
+    "last_updated": "2026-12-18"
+  }
+}
